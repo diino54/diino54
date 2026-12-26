@@ -1,4 +1,4 @@
-## Software for Linux 🐧
+## Software for Linux 🐧🤖
 
 - **[Antlia](https://github.com/diino54/Antlia)**: Steam Manager
 - **[Lyra](https://github.com/diino54/Lyra)**: Equalizer
